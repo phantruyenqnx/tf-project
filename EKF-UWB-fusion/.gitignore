@@ -1,0 +1,110 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# debug information files
+*.dwo
+
+# C specific
+*.i
+*.s
+
+# C++ specific
+*.ii
+*.cpp.bak
+
+# CMake
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+cmake_uninstall.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+build/
+out/
+
+# Makefile / autotools
+Makefile.in
+autom4te.cache/
+aclocal.m4
+configure
+config.status
+config.log
+config.guess
+config.sub
+ltmain.sh
+missing
+depcomp
+install-sh
+
+# ROS2 specific
+log/
+install/
+build/
+*.pyc
+__pycache__/
+.catkin_tools/
+.catkin_workspace
+devel/
+.ros/
+*.bag
+*.bag.active
+
+# ROS2 generated files
+msg/*.cpp
+srv/*.cpp
+action/*.cpp
+*_msgs/
+*_interfaces/
+
+# Colcon
+log/
+install/
+build/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+*standalone
